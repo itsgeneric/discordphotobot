@@ -2,7 +2,7 @@
 
 A Discord bot that finds faces in images posted to a server, groups them by identity, and lets members tag who is who.
 
-This is the prototype behind the paper **"Face Recognition Models for Social Media"** (Anirudh R, Dikshith Manjunatha, Manjunatha S; IEEE conference). The paper compares KNN, SVM, FaceNet, HOG and CNN models for accuracy, latency and cloud cost. Its final design is a hybrid that runs the CNN only when HOG fails, reaching 95% accuracy at about 0.9 s per image. This repository contains the HOG-based pipeline.
+This is the prototype behind the paper **"Face Recognition Models for Social Media"** (Anirudh R, Dikshith Manjunatha, Manjunatha S; 2025 9th International Conference on Computational System and Information Technology for Sustainable Solutions, CSITSS, IEEE). The paper compares KNN, SVM, FaceNet, HOG and CNN models for accuracy, latency and cloud cost. Its final design is a hybrid that runs the CNN only when HOG fails, reaching 95% accuracy at about 0.9 s per image. This repository contains the HOG-based pipeline.
 
 ## How it works
 
